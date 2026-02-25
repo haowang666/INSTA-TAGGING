@@ -18,8 +18,8 @@ A simple web tool to extract tagged user information from Instagram posts.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/instagram-tagging.git
-   cd instagram-tagging
+   git clone https://github.com/haowang666/INSTA-TAGGING.git
+   cd INSTA-TAGGING
    ```
 
 2. Install dependencies:
